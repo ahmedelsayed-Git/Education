@@ -141,6 +141,13 @@ footer{text-align:right}
 
 @media(max-width:640px){.footgrid{grid-template-columns:1fr;gap:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* هوية ذهبية موحدة مع المنصة: اختيار واضح وتباين وتركيز */
+.footcol a{border-radius:10px;padding-inline:10px}
+.footcol a.active{background:linear-gradient(135deg,#f7d774,#e9b949);color:#2a2000;font-weight:800}
+.footbar a{display:inline-flex;align-items:center;min-height:44px}
+a:focus-visible,button:focus-visible{outline:3px solid #b8860b;outline-offset:2px}
+.btn-gold{border:1.5px solid #b8860b}
 </style>
 </head>
 <body>
@@ -392,6 +399,15 @@ document.querySelectorAll('.faq-item').forEach(function(item){
       o.classList.remove('open'); o.querySelector('.faq-a').style.maxHeight='0';
     });
     if(!open){ item.classList.add('open'); ans.style.maxHeight=ans.scrollHeight+'px'; }
+  });
+});
+</script>
+
+<script>
+document.querySelectorAll('.footcol a').forEach(function(a){
+  a.addEventListener('click',function(){
+    document.querySelectorAll('.footcol a.active').forEach(function(x){x.classList.remove('active');x.removeAttribute('aria-current');});
+    a.classList.add('active'); a.setAttribute('aria-current','true');
   });
 });
 </script>
