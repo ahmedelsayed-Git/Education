@@ -126,7 +126,7 @@ footer{background:var(--navy2);color:#93a7c2;padding:30px 0 calc(30px + max(env(
 footer .fname{font-family:"Cairo";font-weight:800;color:#fff;font-size:16px}
 footer .latin{letter-spacing:2px;font-size:12px;color:var(--gold2)}
 footer{text-align:right}
-.footgrid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr 1.2fr;gap:28px}
+.footgrid{display:grid;grid-template-columns:1.2fr 1fr;gap:18px 36px;max-width:980px;margin:0 auto}
 .footcol h3{color:var(--gold2);margin:0 0 12px;font-size:18px}
 .footcol p{line-height:1.9;margin:6px 0;color:#c4d3e6}
 .footbrand{display:flex;align-items:center;gap:12px}
@@ -138,8 +138,8 @@ footer{text-align:right}
 .footbar{margin-top:30px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14);
   display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;justify-content:space-between}
 .footbar a{color:var(--gold2);text-decoration:none;padding:8px 2px}
-@media(max-width:1024px){.footgrid{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){.footgrid{grid-template-columns:1fr;gap:22px}}
+
+@media(max-width:640px){.footgrid{grid-template-columns:1fr;gap:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
@@ -354,12 +354,6 @@ footer{text-align:right}
 <footer>
   <div class="wrap">
     <div class="footgrid">
-      <section class="footcol">
-        <p class="footbrand"><img id="footLogo" alt="شعار أحمد السيد"><b>منصة الذهبي التعليمية</b></p>
-        <p>مراجعة وتدريب تفاعلي للصفين الأول والثالث الابتدائي على صفحات الكتاب: حفظ كلمات قبل الحل،
-        تصحيح فوري بشرح، نجوم وأوائل، و«أخطائي ومراجعتها» حتى يحل الطالب صح.</p>
-        <p class="footsup">بإشراف أحمد السيد</p>
-      </section>
       <nav class="footcol" aria-label="روابط سريعة">
         <h3>روابط سريعة</h3>
         <a href="#top">الرئيسية</a>
@@ -370,13 +364,6 @@ footer{text-align:right}
         <a href="https://ahmed-education.ahmedelsayed-education.workers.dev/#/login" target="_blank" rel="noopener">تسجيل الدخول</a>
         <a href="https://ahmed-education.ahmedelsayed-education.workers.dev/#/register" target="_blank" rel="noopener">إنشاء حساب</a>
       </nav>
-      <section class="footcol">
-        <h3>الصفوف والمواد</h3>
-        <p><a href="https://ahmed-education.ahmedelsayed-education.workers.dev/#/register?grade=1" target="_blank" rel="noopener">🎒 الصف الأول الابتدائي — 79 جنيهًا / الترم</a>
-        Connect Plus · اللغة الإنجليزية · التربية الدينية · اللغة العربية · MATH</p>
-        <p><a href="https://ahmed-education.ahmedelsayed-education.workers.dev/#/register?grade=3" target="_blank" rel="noopener">📚 الصف الثالث الابتدائي — 99 جنيهًا / الترم</a>
-        Connect Plus · ملحق Connect Plus · كونكت بلس المعاصر · التربية الدينية</p>
-      </section>
       <section class="footcol">
         <h3>تواصل معنا</h3>
         <a href="https://ahmed-education.ahmedelsayed-education.workers.dev/#/register" target="_blank" rel="noopener">🎁 سجّل مجانًا وجرّب أول درس من كل مادة</a>
@@ -394,8 +381,6 @@ footer{text-align:right}
 </footer>
 <script>
   document.getElementById('footYear').textContent = new Date().getFullYear();
-  var brandImg = document.querySelector('.brand img');
-  if (brandImg) document.getElementById('footLogo').src = brandImg.src;
 </script>
 
 <script>
